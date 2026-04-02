@@ -1,0 +1,26 @@
+{
+  "name": "obed-cli",
+  "version": "1.0.0",
+  "description": "Obed's Personal Cloud and Server Automation Tool",
+  "main": "index.js",
+  "bin": {
+    "obed-cli": "bin/obed-cli"
+  },
+  "scripts": {
+    "postinstall": "mkdir -p bin && go build -o bin/obed-cli main.go",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "go",
+    "automation",
+    "docker",
+    "server"
+  ],
+  "author": "Obed",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=10"
+  }
+}

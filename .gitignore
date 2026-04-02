@@ -1,0 +1,14 @@
+# Binaries
+obed-cli
+obed-cli-linux
+obed-cli-mac
+obed-cli.exe
+bin/
+
+# Go dependencies
+vendor/
+go.sum
+
+# OS files
+.DS_Store
+*.swp
