@@ -67,3 +67,4 @@ obed-cli server update
 
 ## 📄 License
 MIT © Obed
+# obed-cli
